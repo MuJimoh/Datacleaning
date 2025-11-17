@@ -23,7 +23,7 @@
 - A credit score value were missing
 
 ### **2. Date correction**
-- The date were wrongle inserted
+- The date were wrongly inserted
 
 
 ### **3. wrong value**
